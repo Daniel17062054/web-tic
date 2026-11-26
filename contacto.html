@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Pulpos: el misterio de los tres corazones</title>
+  <meta name="description" content="Formulario de contacto para enviar preguntas sobre los pulpos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:wght@600;700&display=swap">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="cabecera">
+      <a href="index.html" class="logo">Pulpos y sus tres corazones</a>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="corazones.html">Tres corazones</a></li>
+          <li><a href="especies.html">Especies</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <h1>Contacto</h1>
+    <p>
+      ¿Tienes una duda sobre los pulpos? Rellena el formulario. Los campos con
+      asterisco (*) son obligatorios.
+    </p>
+    <form action="#" method="post">
+      <label for="nombre">Nombre *</label>
+      <input
+        type="text"
+        id="nombre"
+        name="nombre"
+        required
+        autocomplete="name"
+      >
+      <label for="email">Correo electrónico *</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        required
+        autocomplete="email"
+      >
+      <label for="edad">Edad</label>
+      <input
+        type="number"
+        id="edad"
+        name="edad"
+        min="5"
+        max="120"
+      >
+      <label for="fecha">Fecha en la que te gustaría una charla</label>
+      <input
+        type="date"
+        id="fecha"
+        name="fecha"
+      >
+      <label for="tema">Tema de interés</label>
+      <select id="tema" name="tema">
+        <option value="corazones">Los tres corazones</option>
+        <option value="sangre">La sangre azul</option>
+        <option value="especies">Las especies</option>
+        <option value="otro">Otro</option>
+      </select>
+      <fieldset>
+        <legend>¿Cuánto sabes de pulpos?</legend>
+        <label><input type="radio" name="nivel" value="nada" checked> Casi nada</label>
+        <label><input type="radio" name="nivel" value="algo"> Algo</label>
+        <label><input type="radio" name="nivel" value="mucho"> Mucho</label>
+      </fieldset>
+      <fieldset>
+        <legend>¿Qué te interesa?</legend>
+        <label><input type="checkbox" name="interes" value="anatomia"> Anatomía</label>
+        <label><input type="checkbox" name="interes" value="inteligencia"> Inteligencia</label>
+        <label><input type="checkbox" name="interes" value="conservacion"> Conservación</label>
+      </fieldset>
+      <label for="mensaje">Tu pregunta *</label>
+      <textarea
+        id="mensaje"
+        name="mensaje"
+        rows="5"
+        required
+      >
+      </textarea>
+      <fieldset>
+        <legend>Privacidad</legend>
+        <label>
+          <input type="checkbox" name="acepto" value="si" required> Acepto el
+          tratamiento de mis datos solo para responder a esta consulta *
+        </label>
+      </fieldset>
+      <button type="submit">Enviar pregunta</button>
+    </form>
+  </main>
+  <footer>
+    <div class="pie">
+      <div class="pie-col">
+        <h2>Mapa del sitio</h2>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="corazones.html">Tres corazones</a></li>
+          <li><a href="especies.html">Especies</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="pie-col">
+        <h2>Créditos y licencia</h2>
+        <ul>
+          <li>
+            Ilustraciones: creadas por el equipo con ayuda de IA (Claude, Anthropic). Uso
+            libre dentro de este proyecto.
+          </li>
+          <li>
+            Datos consultados en <a href="https://es.wikipedia.org/wiki/Octopoda"
+            target="_blank" rel="noopener noreferrer">Wikipedia: Octopoda (pestaña
+            nueva)</a> y <a
+            href="https://www.nationalgeographic.com/animals/invertebrates/facts/common-octopus"
+            target="_blank" rel="noopener noreferrer">National Geographic (pestaña
+            nueva)</a>.
+          </li>
+        </ul>
+      </div>
+      <p class="licencia">
+        Contenido propio publicado bajo licencia <a
+        href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" target="_blank"
+        rel="noopener noreferrer">Creative Commons BY-NC 4.0 (pestaña nueva)</a>.
+        Proyecto escolar, curso 2026-2027.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
